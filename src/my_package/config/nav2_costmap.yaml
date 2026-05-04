@@ -1,0 +1,18 @@
+local_costmap:
+  ros__parameters:
+    update_frequency: 5.0
+    publish_frequency: 2.0
+    global_frame: odom
+    robot_base_frame: base_link
+    rolling_window: true
+    width: 5
+    height: 5
+    resolution: 0.05
+
+    # ONE plugin that reads your MERGED map
+    plugins: ["merged_layer"]
+
+    merged_layer:
+      plugin: "test_c/GridLayer"
+      enabled: true
+      grid_topic: "/merged_map"

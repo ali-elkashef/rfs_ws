@@ -1,0 +1,7 @@
+<library path="grid_layer_lib">
+  <class name="test_c/GridLayer"
+         type="test_c::GridLayer"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>Costmap layer from OccupancyGrid topic</description>
+  </class>
+</library>
